@@ -287,7 +287,7 @@ FFGLORY_HTTP_TIMEOUT = 8
 
 
 def ffglory_request(method, path, payload=None):
-    key = os.environ.get('FFGLORY_API_KEY', '').strip()
+    key = os.environ.get('ak_fa76f2a3b491fdab695f630691ea01b50927b374bce3a653f8f488a794425f40', '').strip()
     if not key:
         raise RuntimeError('FFGlory is not configured. Add FFGLORY_API_KEY in your hosting environment, then restart the app.')
 
