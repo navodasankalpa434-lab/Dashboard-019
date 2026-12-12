@@ -338,7 +338,7 @@ def ffglory_overview():
     u, err = need('admin')
     if err:
         return err
-    if not os.environ.get('FFGLORY_API_KEY', '').strip():
+    if not os.environ.get('ak_fa76f2a3b491fdab695f630691ea01b50927b374bce3a653f8f488a794425f40', '').strip():
         return jsonify({'error': 'FFGlory API key is not set. Add FFGLORY_API_KEY in your hosting environment and restart the app.'}), 503
 
     # Run read-only requests concurrently so a slow endpoint does not multiply the wait time.
